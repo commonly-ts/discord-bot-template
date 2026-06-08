@@ -16,7 +16,6 @@ pnpm install    # Install packages
 # Recommended pre-build scripts
 pnpm format     # Format every file with Prettier
 pnpm lint       # Check for linting issues
-pnpm typecheck  # Check for any type errors
 
 pnpm build      # Build into lib/
 
