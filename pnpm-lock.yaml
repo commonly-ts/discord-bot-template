@@ -18,8 +18,8 @@ importers:
         specifier: ^0.2.2
         version: 0.2.2
       trivious:
-        specifier: ^2.3.5
-        version: 2.3.5
+        specifier: ^2.3.6
+        version: 2.3.6
       typeorm:
         specifier: ^1.0.0
         version: 1.0.0(pg@8.21.0)
@@ -1974,8 +1974,8 @@ packages:
     resolution: {integrity: sha512-L0Orpi8qGpRG//Nd+H90vFB+3iHnue1zSSGmNOOCh1GLJ7rUKVwV2HvijphGQS2UmhUZewS9VgvxYIdgr+fG1A==}
     hasBin: true
 
-  trivious@2.3.5:
-    resolution: {integrity: sha512-r16pDVzYwQRH4Lx9ya9Rj0aeo/qk4Heud5Cr6ALgVW4Mixu96UXfp/fSytH1rVLfKPFXe7QWUHwous/RfF3OnA==}
+  trivious@2.3.6:
+    resolution: {integrity: sha512-nF23W1O4k2Oks/JYddTqqz7JVGZo8C3dI8KmNDFxV/APAH4kq/9FuRNcRS5qMtPMrL5QoAsHlmDsa5eTkvQ0Xw==}
 
   ts-api-utils@2.5.0:
     resolution: {integrity: sha512-OJ/ibxhPlqrMM0UiNHJ/0CKQkoKF243/AEmplt3qpRgkW8VG7IfOS41h7V8TjITqdByHzrjcS/2si+y4lIh8NA==}
@@ -4066,7 +4066,7 @@ snapshots:
 
   tree-kill@1.2.2: {}
 
-  trivious@2.3.5:
+  trivious@2.3.6:
     dependencies:
       chalk: 5.6.2
       discord.js: 14.26.4
