@@ -1,31 +1,26 @@
 {
 	"compilerOptions": {
-		"target": "ES2022",
+		"target": "es2025",
 		"module": "nodenext",
-		"moduleResolution": "NodeNext",
+		"moduleResolution": "nodenext",
 		"outDir": "lib",
-		"declaration": true,
+		"rootDir": "src",
 		"strict": true,
-		"skipLibCheck": true,
-		"esModuleInterop": false,
-		"resolveJsonModule": true,
 		"allowSyntheticDefaultImports": true,
-		"forceConsistentCasingInFileNames": true,
 		"emitDecoratorMetadata": true,
 		"experimentalDecorators": true,
 		"strictPropertyInitialization": false,
-		"sourceMap": false,
-		"baseUrl": ".",
+		"sourceMap": true,
 		"paths": {
-			"@typings": ["src/shared/typings.ts"],
-			"@feature/*": ["src/features/*"],
+			"@typings": ["./src/shared/typings.ts"],
+			"@feature/*": ["./src/features/*"],
 
-			"@db": ["src/db/index.ts"],
-			"@db/*": ["src/db/*"],
+			"@db": ["./src/db/index.ts"],
+			"@db/*": ["./src/db/*"],
 
-			"@builders/*": ["src/shared/builders/*"],
-			"@utility/*": ["src/shared/utility/*"],
-			"@shared/*": ["src/shared/*"]
+			"@builders/*": ["./src/shared/builders/*"],
+			"@utility/*": ["./src/shared/utility/*"],
+			"@shared/*": ["./src/shared/*"]
 		},
 		"typeRoots": ["node_modules/@types"]
 	},
