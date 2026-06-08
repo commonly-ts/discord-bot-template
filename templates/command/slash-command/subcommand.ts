@@ -1,9 +1,9 @@
 import { SlashCommandSubcommandBuilder } from "discord.js";
-import { createActionRow, createSubcommand, interactionReply } from "trivious";
+import { createActionRow, createSlashSubcommand, interactionReply } from "trivious";
 
 import builderExample from "../../builder/builder.example";
 
-export default createSubcommand({
+export default createSlashSubcommand({
 	active: true,
 	data: new SlashCommandSubcommandBuilder()
 		.setName("subcommand")

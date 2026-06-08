@@ -4,7 +4,6 @@ import { createSubcommand, interactionReply } from "trivious";
 export default createSubcommand({
 	active: true,
 	data: new SlashCommandSubcommandBuilder().setName("ping").setDescription("Ping pong!"),
-
 	async execute(client, interaction) {
 		const ping = (await interaction.fetchReply()).createdTimestamp - interaction.createdTimestamp;
 

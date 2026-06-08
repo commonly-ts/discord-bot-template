@@ -1,7 +1,6 @@
-import { Component, ComponentContext, customId, interactionReply } from "trivious";
+import { createButtonComponent, customId, interactionReply } from "trivious";
 
-export default {
-	component: ComponentContext.Button,
+export default createButtonComponent({
 	identifier: "unique_id",
 	async execute(client, interaction) {
 		if (!interaction.isButton()) return;
@@ -12,4 +11,4 @@ export default {
 			replyPayload: { content: `You pressed the button! Passed id: ${data}` },
 		});
 	},
-} satisfies Component;
+});
